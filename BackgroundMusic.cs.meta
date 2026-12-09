@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 1be6fae0fee560649b6de93d5fd2e9a2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - menuMusic: {fileID: 8300000, guid: d09406a2e7027754ebd5e411eb0aeba2, type: 3}
+  - dressUpMusic: {fileID: 8300000, guid: 4132229cb62f0fe499eea028fce74595, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
